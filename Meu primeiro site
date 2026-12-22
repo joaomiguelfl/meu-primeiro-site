@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 40px;
+}
+h1 { color: #38bdf8; font-size: 40px; }
+button {
+  background: #38bdf8;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<h1>João Miguel</h1>
+<h2>Estudante de Desenvolvimento de Sistemas - ETE</h2>
+<p>Olá! Sou estudante da ETE de Pernambuco e estou aprendendo a criar sites e sistemas.</p>
+<h3>O que eu sei fazer:</h3>
+<p>HTML - CSS - JavaScript (aprendendo)</p>
+<button>Me chamar no WhatsApp</button>
+</body>
+</html>
